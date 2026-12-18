@@ -96,3 +96,24 @@ devtrack/
 ├── index.html
 ├── package.json
 └── vite.config.js
+
+Como Executar Localmente
+
+# 1. Clonar o repositório
+git clone [https://github.com/LPSS10/devtrack-react.git](https://github.com/LPSS10/devtrack-react.git)
+
+# 2. Acessar a pasta do projeto
+cd devtrack-react
+
+# 3. Instalar dependências
+npm install
+
+# 4. Iniciar o servidor de desenvolvimento
+npm run dev
+
+Autor
+Luís Paulo da Silva de Siqueira
+
+GitHub: @LPSS10
+
+Demo: devtrack-react-roan.vercel.app
